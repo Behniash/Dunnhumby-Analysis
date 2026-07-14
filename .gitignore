@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+venv/
+.env
+
+# Data
+data/
+data/processed/
+
+# Models
+models/
+
+# IDE
+.vscode/
+.idea/
